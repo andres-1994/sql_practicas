@@ -9,6 +9,7 @@ Uso ejemplos de productos y ventas para practicar cómo consultar datos, resumir
 | Tipo | Ejemplo | Qué practico |
 | --- | --- | --- |
 | Vista | [`V_PRODUCTOS.sql`](V_PRODUCTOS.sql) | Organizar la consulta de productos en una vista reutilizable. |
+| Vista | [`V_PRODUCTOS_INACTIVOS.SQL`](V_PRODUCTOS_INACTIVOS.SQL) | Filtrar los productos inactivos y consultar su marca y origen. |
 | Vista | [`V_VENTAS_RESUMEN.sql`](V_VENTAS_RESUMEN.sql) | Resumir información de ventas para facilitar su análisis. |
 | Procedimiento almacenado | [`sp_ventas_por_rango_estado.sql`](sp_ventas_por_rango_estado.sql) | Consultar ventas con parámetros de rango de fechas y estado. |
 | Trigger | Capitalización de datos de productos | Aplicar reglas de formato antes de insertar un registro. |
